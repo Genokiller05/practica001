@@ -1,0 +1,5 @@
+package mx.diegosolis.perfil_usuario
+
+import io.flutter.embedding.android.FlutterActivity
+
+class MainActivity : FlutterActivity()
